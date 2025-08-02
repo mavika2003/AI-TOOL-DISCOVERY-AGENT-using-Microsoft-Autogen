@@ -1,0 +1,12 @@
+autogen
+requests
+python-dotenv
+openai
+beautifulsoup4
+aiohttp
+certifi
+slack-sdk
+rapidfuzz
+selenium
+webdriver-manager
+pandas
